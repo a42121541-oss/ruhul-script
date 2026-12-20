@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruhul-script - App Catalog</title>
+
+    <style>
+      /* =====================================
+   EFEK TERBARU
+===================================== */
+
+/* Header label jadi berkilau */
+.header-label {
+    background: linear-gradient(90deg, #b18aff, #00e5ff, #b18aff);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: labelGradient 3s linear infinite;
+}
+
+@keyframes labelGradient {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 200% 50%;
+    }
+}
+
+/* Kategori ada border glow pas aktif */
+.category-btn.active {
+    border: 1px solid rgba(121, 238, 0, 0.7019607843137254);
+}
+
+/* Kartu icon berputar pelan pas hover */
+.app-card:hover .app-icon {
+    animation: iconSpin 0.6s ease;
+}
+
+@keyframes iconSpin {
+    0% {
+        transform: rotate(0deg) scale(1);
+    }
+    50% {
+        transform: rotate(15deg) scale(1.2);
+    }
+    100% {
+        transform: rotate(-5deg) scale(1.1);
+    }
+}
+
+/* Search box ada cahaya pinggir */
+.search-box {
+    border-radius: 14px;
+}
+
+.search-box:focus-within {
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.3);
+}
+
+/* Tombol to top ada denyut */
+#toTop {
+    animation: toTopPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes toTopPulse {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(177, 138, 255, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 22px rgba(0, 229, 255, 0.6);
+    }
+}
+
+/* Hero paragraf muncul pelan */
+.hero p {
+    animation: heroTextIn 1.2s ease 0.3s both;
+}
+
+@keyframes heroTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* App card border makin terang pas hover */
+.app-card:hover {
+    border-color: rgba(177, 138, 255, 0.5);
+}
+
+/* Footer teks jalan pelan */
+footer {
+    animation: footerFade 3s ease-in-out infinite alternate;
+}
+
+@keyframes footerFade {
+    from {
+        opacity: 0.75;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+      /* =====================================
+   EFEK SERU LAGI
+===================================== */
+
+/* Hero muncul pelan pas buka */
+.hero {
+    animation: heroIn 1s ease both;
+}
+
+@keyframes heroIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tombol kategori pas ditekan */
+.category-btn:active {
+    transform: scale(0.92);
+}
+
+/* Search box bergetar halus pas ketik */
+.search-box {
+    transition: 0.25s ease;
+}
+
+.search-box.typing {
+    transform: scale(1.01);
+}
+
+/* App icon ada glow */
+.app-icon {
+    filter: drop-shadow(0 0 8px rgba(177, 138, 255, 0.45));
+}
+
+/* Nama script nyala pas hover */
+.app-card:hover h3 {
+    color: #d9ccff;
+    text-shadow: 0 0 12px rgba(177, 138, 255, 0.6);
+}
+
+/* Deskripsi agak terang pas hover */
+.app-card:hover .app-description {
+    color: #c7c2e2;
+}
+
+/* Back to top muncul dengan bounce */
+#toTop.show {
+    animation: toTopBounce 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes toTopBounce {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Marquee makin nyala pas hover */
+.marquee:hover .marquee-inner {
+    animation-play-state: paused;
+    color: #ffffff;
+    text-shadow: 0 0 12px #b18aff;
+}
+
+/* Garis bawah logo */
+.logo {
+    position: relative;
+}
+
+.logo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #b18aff, #00e5ff);
+    box-shadow: 0 0 8px #b18aff;
+}
+
+      /* =====================================
+   EFEK BARU LAGI
+===================================== */
+
+/* Header ngambang pelan */
+header {
+    animation: headerFloat 1s ease-in-out infinite;
+}
+
+@keyframes headerFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Logo gradient jalan */
+.logo {
+    background: linear-gradient(90deg, #fff, #b18aff, #00e5ff, #fff);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: logoRun 4s linear infinite;
+}
+
+@keyframes logoRun {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 300% 50%;
+    }
+}
+
+/* Kategori aktif makin nyala */
+.category-btn.active {
+    box-shadow: 0 0 18px rgba(177, 138, 255, 0.55);
+    transform: translateY(-2px);
+}
+
+/* Search ada icon berdenyut */
+.search-box {
+    position: relative;
+}
+
+.search-box::before {
+    content: "🔍";
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    animation: searchPulse 1.8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes searchPulse {
+    0%, 100% {
+        opacity: 0.6;
+        transform: translateY(-50%) scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-50%) scale(1.15);
+    }
+}
+
+/* Biar teks input gak ketutup icon */
+.search-box input {
+    padding-left: 40px;
+}
+
+/* Kartu shine pelan pas muncul */
+.app-card {
+    overflow: hidden;
+}
+
+.app-card::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 40%;
+    height: 200%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.08),
+        transparent
+    );
+    transform: rotate(20deg);
+    animation: cardShine 5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes cardShine {
+    0%, 60% {
+        left: -60%;
+    }
+    100% {
+        left: 130%;
+    }
+}
+
+/* Footer makin keliatan */
+footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(177, 138, 255, 0.15);
+}
+
+/* Scrollbar jadi ungu */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #090914;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#b18aff, #00e5ff);
+    border-radius: 999px;
+}
+
+      /* =====================================
+   EFEK BARU LAGI
+===================================== */
+
+/* Logo nyala */
+.logo {
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    text-shadow: 0 0 15px #b18aff;
+    transform: scale(1.05);
+}
+
+/* Header label berkedip pelan */
+.header-label {
+    animation: labelBlink 2.5s ease-in-out infinite;
+}
+
+@keyframes labelBlink {
+    0%, 100% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+/* Search box nyala pas fokus */
+.search-box input:focus {
+    outline: none;
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.35);
+}
+
+/* Kartu muncul lebih mewah */
+.app-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Icon kartu muter dikit pas hover */
+.app-icon {
+    display: inline-block;
+    transition: 0.4s ease;
+}
+
+.app-card:hover .app-icon {
+    transform: rotate(-10deg) scale(1.15);
+}
+
+/* Footer teks glow */
+footer p {
+    transition: 0.3s ease;
+}
+
+footer:hover p {
+    text-shadow: 0 0 10px rgba(177, 138, 255, 0.5);
+}
+
+/* Tombol back to top makin nyala */
+#toTop.show {
+    box-shadow: 0 0 18px rgba(177, 138, 255, 0.6);
+}
+
+/* Judul section ada garis glow */
+.section-title {
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #b18aff, #00e5ff, transparent);
+    box-shadow: 0 0 10px #b18aff;
+}
+
+      /* =====================================
+   EFEK KEREN LEVEL UP
+===================================== */
+
+/* Judul glow berdenyut */
+.hero h1 {
+    animation: titleGlow 2.5s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 5px rgba(177, 138, 255, 0.4));
+    }
+    50% {
+        filter: drop-shadow(0 0 18px rgba(0, 229, 255, 0.7));
+    }
+}
+
+/* Border kartu berjalan */
+.app-card {
+    position: relative;
+}
+
+.app-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    padding: 1px;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        #b18aff,
+        #00e5ff,
+        transparent
+    );
+    background-size: 300% 100%;
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    animation: borderRun 3s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes borderRun {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 300% 50%;
+    }
+}
+
+/* Tombol download pulse */
+.download-btn {
+    animation: btnPulse 2s ease-in-out infinite;
+}
+
+@keyframes btnPulse {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(121, 72, 223, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(0, 229, 255, 0.55);
+    }
+}
+
+/* Nebula background */
+body {
+    background:
+        radial-gradient(circle at 20% 30%, rgba(120, 60, 255, 0.12), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(0, 180, 255, 0.10), transparent 40%),
+        #090914;
+    background-size: 200% 200%;
+    animation: nebulaMove 15s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaMove {
+    from {
+        background-position: 0% 0%;
+    }
+    to {
+        background-position: 100% 100%;
+    }
+}
+
+/* Kilat pas klik */
+.lightning {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow:
+        0 0 10px #fff,
+        0 0 25px #b18aff,
+        0 0 45px #00e5ff;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    animation: lightningPop 0.5s ease-out forwards;
+}
+
+@keyframes lightningPop {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(3);
+    }
+}
+
+/* Getar halus */
+.shake-screen {
+    animation: screenShake 0.25s ease;
+}
+
+@keyframes screenShake {
+    0%, 100% { transform: translate(0, 0); }
+    25% { transform: translate(2px, -2px); }
+    50% { transform: translate(-2px, 2px); }
+    75% { transform: translate(2px, 2px); }
+}
+
+      
+      /* =====================================
+   EFEK BARU LAGI
+===================================== */
+
+/* Kartu melayang pelan */
+.app-card {
+    animation: cardFloat 3s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+    0%, 100% {
+        margin-top: 0;
+    }
+    50% {
+        margin-top: -6px;
+    }
+}
+
+/* Kalau di hover, berhenti melayang */
+.app-card:hover {
+    animation-play-state: paused;
+}
+
+/* Hero judul getar halus */
+.hero h1:hover {
+    animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-2px); }
+    75% { transform: translateX(2px); }
+}
+
+/* Search makin nyala */
+.search-box input {
+    transition: 0.3s ease;
+}
+
+.search-box input:hover {
+    border-color: rgba(177, 138, 255, 0.6);
+    box-shadow: 0 0 15px rgba(177, 138, 255, 0.25);
+}
+
+/* Back to top muter */
+#toTop {
+    transition: 0.3s ease;
+}
+
+#toTop:hover {
+    transform: translateY(-4px) rotate(360deg);
+}
+
+/* Teks jalan (marquee) */
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    border-top: 1px solid rgba(177, 138, 255, 0.2);
+    border-bottom: 1px solid rgba(177, 138, 255, 0.2);
+    padding: 10px 0;
+    margin-top: 30px;
+}
+
+.marquee-inner {
+    display: inline-block;
+    animation: marqueeMove 12s linear infinite;
+    color: #b9b4d6;
+    font-size: 13px;
+}
+
+@keyframes marqueeMove {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* Bayangan ungu kartu */
+.app-card:hover {
+    box-shadow: 0 0 30px rgba(177, 138, 255, 0.35);
+}
+
+/* Info count glow */
+.info-count {
+    transition: 0.3s ease;
+}
+
+      /* =====================================
+   EFEK TAMBAHAN LAGI
+===================================== */
+
+/* Judul makin berkilau */
+.hero h1 {
+    filter: drop-shadow(0 0 8px rgba(177, 138, 255, 0.4));
+}
+
+/* Kartu bounce */
+.app-card {
+    animation: cardBounce 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes cardBounce {
+    0% {
+        opacity: 0;
+        transform: translateY(25px) scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Kategori garis bawah */
+.category-btn {
+    position: relative;
+}
+
+.category-btn::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #b18aff, #00e5ff);
+    transition: 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.category-btn:hover::after {
+    width: 60%;
+}
+
+/* Background glow berdenyut */
+body::before {
+    animation: glowMove 9s ease-in-out infinite alternate,
+               pulseGlow 4s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+    0%, 100% {
+        opacity: 0.7;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+/* Tombol panah */
+.download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.download-btn .arrow {
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.download-btn:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* Bintang klik */
+.click-star {
+    position: fixed;
+    pointer-events: none;
+    font-size: 20px;
+    z-index: 9998;
+    animation: starFly 0.8s ease-out forwards;
+}
+
+@keyframes starFly {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--x), var(--y)) scale(0.3);
+    }
+}
+
+/* Cursor glow (hanya desktop) */
+#cursorGlow {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(177,138,255,0.6), transparent);
+    pointer-events: none;
+    z-index: 999;
+    transform: translate(-50%, -50%);
+    transition: 0.1s ease;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    #cursorGlow {
+        display: block;
+    }
+}
+
+      /* =====================================
+   EFEK TAMBAHAN
+===================================== */
+
+/* Progress bar atas */
+#progressBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(90deg, #b18aff, #00e5ff, #ff4fd8);
+    z-index: 999;
+    box-shadow: 0 0 12px #b18aff;
+    transition: width 0.1s ease;
+}
+
+/* Loading screen */
+#loading {
+    position: fixed;
+    inset: 0;
+    background: #090914;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+#loading.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-ring {
+    width: 55px;
+    height: 55px;
+    border: 4px solid rgba(177, 138, 255, 0.2);
+    border-top-color: #b18aff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Judul gradient jalan */
+.hero h1 {
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #b18aff,
+        #00e5ff,
+        #ffffff
+    );
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 4s linear infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 300% 50%;
+    }
+}
+
+/* Kartu cahaya ikut mouse */
+.app-card {
+    --mouse-x: 50%;
+    --mouse-y: 50%;
+}
+
+.app-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: radial-gradient(
+        circle at var(--mouse-x) var(--mouse-y),
+        rgba(177, 138, 255, 0.18),
+        transparent 45%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.app-card:hover::after {
+    opacity: 1;
+}
+
+/* Tombol shine lewat */
+.download-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.download-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: none;
+}
+
+.download-btn:hover::after {
+    animation: shine 0.9s ease;
+}
+
+@keyframes shine {
+    to {
+        left: 130%;
+    }
+}
+
+/* Kategori scale */
+.category-btn {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
+}
+
+.category-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* Badge baru */
+.badge-new {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: linear-gradient(135deg, #ff4fd8, #b18aff);
+    color: white;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 999px;
+    box-shadow: 0 0 12px rgba(255, 79, 216, 0.5);
+    animation: badgePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+/* Footer glow */
+footer {
+    transition: 0.3s ease;
+}
+
+footer:hover {
+    color: #c9c4e8;
+    text-shadow: 0 0 10px rgba(177, 138, 255, 0.4);
+}
+
+/* Partikel tambahan kedip */
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+        /* =====================================
+           1. RESET
+        ===================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+          
+            background: #090914;
+            color: #f51414;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* =====================================
+           2. BACKGROUND GLOW
+           ::before dan ::after itu elemen
+           buatan CSS buat cahaya
+        ===================================== */
+        body::before {
+            content: "";
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(
+                circle,
+                rgba(112, 52, 255, 0.20),
+                transparent 70%
+            );
+            top: -180px;
+            left: -150px;
+            pointer-events: none;
+            z-index: -2;
+            animation: glowMove 9s ease-in-out infinite alternate;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            width: 450px;
+            height: 450px;
+            background: radial-gradient(
+                circle,
+                rgba(30, 100, 255, 0.15),
+                transparent 70%
+            );
+            bottom: -200px;
+            right: -150px;
+            pointer-events: none;
+            z-index: -2;
+            animation: glowMove 12s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes glowMove {
+            from {
+                transform: translate(0, 0) scale(1);
+            }
+            to {
+                transform: translate(50px, 40px) scale(1.1);
+            }
+        }
+
+        /* Kanvas partikel */
+        #particles {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* =====================================
+           3. HEADER
+        ===================================== */
+        header {
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(150, 110, 255, 0.15);
+            background: rgba(12, 12, 28, 0.75);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #b18aff;
+            text-shadow: 0 0 15px rgba(155, 100, 255, 0.5);
+            animation: logoPulse 3s ease-in-out infinite;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        @keyframes logoPulse {
+            0%, 100% {
+                text-shadow: 0 0 10px rgba(155, 100, 255, 0.4);
+            }
+            50% {
+                text-shadow: 0 0 25px rgba(155, 100, 255, 0.9);
+            }
+        }
+
+        .header-label {
+            color: #aaa5c5;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        /* =====================================
+           4. LAYOUT
+        ===================================== */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 7%;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(
+                135deg,
+                rgba(83, 35, 150, 0.65),
+                rgba(24, 43, 100, 0.65)
+            );
+            padding: 35px 25px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(160, 120, 255, 0.3);
+            box-shadow: 0 10px 40px rgba(91, 47, 190, 0.12);
+            position: relative;
+            overflow: hidden;
+            animation: fadeUp 0.7s ease both;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            background: rgba(167, 125, 255, 0.12);
+            filter: blur(40px);
+            right: -60px;
+            top: -60px;
+            pointer-events: none;
+            animation: heroGlow 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes heroGlow {
+            from {
+                transform: scale(1);
+            }
+            to {
+                transform: scale(1.2);
+            }
+        }
+
+        .hero h1 {
+            font-size: 27px;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+            min-height: 36px;
+        }
+
+        /* Kursor ketik */
+        .cursor {
+            display: inline-block;
+            width: 2px;
+            background: #b18aff;
+            animation: blink 0.8s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        .hero p {
+            color: #c7c2df;
+            font-size: 14px;
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* =====================================
+           5. SEARCH
+        ===================================== */
+        .search-box {
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 16px;
+            background: rgba(23, 23, 41, 0.8);
+            border: 1px solid rgba(130, 105, 200, 0.3);
+            border-radius: 12px;
+            color: white;
+            outline: none;
+            font-size: 14px;
+            transition: 0.3s ease;
+        }
+
+        .search-box input:focus {
+            border-color: #a477ff;
+            box-shadow: 0 0 22px rgba(145, 90, 255, 0.35);
+            transform: scale(1.01);
+        }
+
+        .search-box input::placeholder {
+            color: #85819e;
+        }
+
+        /* Info jumlah */
+        .info-count {
+            color: #b9b4d6;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        /* =====================================
+           6. KATEGORI
+        ===================================== */
+        .categories {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            margin-bottom: 28px;
+            padding-bottom: 8px;
+            scrollbar-width: none;
+        }
+
+        .categories::-webkit-scrollbar {
+            display: none;
+        }
+
+        .category-btn {
+            border: 1px solid rgba(130, 105, 200, 0.3);
+            background: rgba(23, 23, 41, 0.8);
+            color: #c8c5dc;
+            padding: 10px 17px;
+            border-radius: 20px;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: 0.25s ease;
+        }
+
+        .category-btn:hover {
+            border-color: #a477ff;
+            color: white;
+            box-shadow: 0 0 14px rgba(145, 90, 255, 0.25);
+            transform: translateY(-2px);
+        }
+
+        .category-btn.active {
+            background: linear-gradient(120deg, #8149ed, #5269e8);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 0 18px rgba(125, 75, 235, 0.45);
+        }
+
+        /* =====================================
+           7. JUDUL + GRID
+        ===================================== */
+        .section-title {
+            font-size: 20px;
+            margin-bottom: 18px;
+            color: #e9e4ff;
+        }
+
+        .app-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        /* =====================================
+           8. KARTU
+        ===================================== */
+        .app-card {
+            background: linear-gradient(
+                145deg,
+                rgba(28, 27, 51, 0.9),
+                rgba(18, 18, 34, 0.9)
+            );
+            border: 1px solid rgba(130, 105, 200, 0.2);
+            border-radius: 16px;
+            padding: 17px;
+            transition: transform 0.25s ease,
+                        border-color 0.3s ease,
+                        box-shadow 0.3s ease;
+            animation: fadeUp 0.5s ease both;
+            position: relative;
+            overflow: hidden;
+            transform-style: preserve-3d;
+        }
+
+        .app-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                #b18aff,
+                transparent
+            );
+            transition: 0.6s ease;
+        }
+
+        .app-card:hover::before {
+            left: 100%;
+        }
+
+        .app-card:hover {
+            border-color: rgba(164, 119, 255, 0.7);
+            box-shadow: 0 15px 40px rgba(111, 64, 220, 0.3);
+        }
+
+        .app-top {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .app-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 13px;
+            background: linear-gradient(135deg, #7448db, #2475b9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 27px;
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(120, 80, 230, 0.25);
+            transition: 0.3s ease;
+        }
+
+        .app-card:hover .app-icon {
+            transform: rotate(-8deg) scale(1.1);
+            box-shadow: 0 0 28px rgba(150, 100, 255, 0.6);
+        }
+
+        .app-info h3 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .app-info p {
+            font-size: 11px;
+            color: #a5a1bc;
+            text-transform: capitalize;
+        }
+
+        .app-description {
+            font-size: 12px;
+            color: #aaa7c0;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* =====================================
+           9. TOMBOL + RIPPLE
+        ===================================== */
+        .download-btn {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: linear-gradient(90deg, #7948df, #4c69d8);
+            color: white;
+            padding: 12px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(110, 70, 220, 0.2);
+            transition: 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .download-btn:hover {
+            box-shadow: 0 0 24px rgba(140, 90, 255, 0.6);
+            transform: translateY(-2px);
+            filter: brightness(1.15);
+        }
+
+        .download-btn:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        .ripple {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.4);
+            transform: scale(0);
+            animation: rippleAnim 0.6s linear;
+            pointer-events: none;
+        }
+
+        @keyframes rippleAnim {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+
+        /* =====================================
+           10. EMPTY + ANIMASI
+        ===================================== */
+        .empty {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 35px 10px;
+            color: #aaa5c5;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: 0.7s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =====================================
+           11. BACK TO TOP
+        ===================================== */
+        #toTop {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 48px;
+            height: 48px;
+            border: none;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #8149ed, #5269e8);
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(15px);
+            transition: 0.3s ease;
+            box-shadow: 0 0 20px rgba(125, 75, 235, 0.5);
+            z-index: 20;
+        }
+
+        #toTop.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        #toTop:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 30px rgba(150, 100, 255, 0.8);
+        }
+
+        /* =====================================
+           12. FOOTER
+        ===================================== */
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            color: #77748f;
+            font-size: 12px;
+            border-top: 1px solid rgba(150, 110, 255, 0.15);
+            margin-top: 40px;
+        }
+
+        /* =====================================
+           13. RESPONSIVE
+        ===================================== */
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px 5%;
+            }
+
+            .app-list {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 23px;
+            }
+
+            header {
+                padding: 18px 5%;
+            }
+
+            .header-label {
+                display: none;
+            }
+        }
+
+        /* Kurangi animasi */
+                @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+  
+<!-- Progress Bar -->
+<div id="progressBar"></div>
+
+<!-- Loading -->
+<div id="loading">
+    <div class="loader-ring"></div>
+</div>
+
+    <!-- Kanvas buat partikel -->
+    <canvas id="particles"></canvas>
+      
+<div id="cursorGlow"></div>
+
+
+  
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Ruhul<span>Script.</span></div>
+        <div class="header-label">SCRIPT MLBB</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero reveal">
+            <h1>
+                <span id="typedText"></span><span class="cursor">&nbsp;</span>
+            </h1>
+            <p>
+                Jelajahi berbagai script dan temukan yang kamu butuhkan
+                di Ruhul-Script anjay kelaz damnn bro!
+            </p>
+        </section>
+
+        <div class="search-box reveal">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="       Cari script..."
+                autocomplete="off"
+            >
+        </div>
+
+        <div class="info-count reveal" id="infoCount"></div>
+
+        <div class="categories reveal">
+            <button class="category-btn active" data-category="Semua">
+                Semua
+            </button>
+            <button class="category-btn" data-category="asassin">
+                Asassin
+            </button>
+            <button class="category-btn" data-category="fighter">
+                Fighter
+            </button>
+            <button class="category-btn" data-category="mage">
+                Mage
+            </button>
+            <button class="category-btn" data-category="tank">
+                Tank
+            </button>
+            <button class="category-btn" data-category="mm">
+                MM
+            </button>
+            <button class="category-btn" data-category="support">
+                Support
+            </button>
+        </div>
+
+        <h2 class="section-title reveal">Kumpulan Script</h2>
+
+        <div class="app-list" id="appList"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ruhul-script. All Rights Reserved.</p>
+        <p>Website katalog.</p>
+    </footer>
+
+    <!-- Tombol kembali ke atas -->
+    <button id="toTop" title="Kembali ke atas">↑</button>
+
+    <script>
+      
+      
+      const loading = document.getElementById("loading");
+
+window.addEventListener("load", () => {
+    setTimeout(() => {
+        loading.classList.add("hide");
+    }, 800);
+});
+
+        // =====================================
+        // DATA SCRIPT
+        // =====================================
+        const apps = [
+            {
+                name: "FANNY ASPIRANTS",
+                category: "asassin",
+                version: "MLBB",
+                icon: "⚔️",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/a9oa7l8nomarqr5/1.Fanny+Aspirants+-+ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "LING COLLECTOR",
+                category: "asassin",
+                version: "MLBB",
+                icon: "🗡️",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/fg7efqns05f792v/2.Ling+Collector+-+ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "CHOU KOF",
+                category: "fighter",
+                version: "MLBB",
+                icon: "🤜🏼",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/xuowtoesq6q8m71/Chou_KOF_-_ruhul-script_%2528SFILE.MOBI%2529.zip/file"
+            },
+            {
+                name: "LUKAS X NARUTO",
+                category: "fighter",
+                version: "MLBB",
+                icon: "🐅",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/tixuiy94xa5idbv/Lukas+X+Naruto+ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "SABER LEGEND",
+                category: "asassin",
+                version: "MLBB",
+                icon: "⚔️",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/7r0sxtwiaxywgrx/1.Saber+Legend+-+ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "NOLAN NEXUS",
+                category: "asassin",
+                version: "MLBB",
+                icon: "🗡️",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/8ugx2hag808ohve/Nolan+Nexus+Sea+-ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "ALDOUS TERBARU",
+                category: "fighter",
+                version: "MLBB",
+                icon: "🤜🏼",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/ta62a0oapc1lmfe/aldous+ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "AULUS X TANJIRO",
+                category: "fighter",
+                version: "MLBB",
+                icon: "🪓",
+                description: "ruhul-script.",
+                link: "https://www.mediafire.com/file/hfe0svp0693ozwp/Aulus+x+Tanjiro+ruhul-script+(SFILE.MOBI).zip/file"
+            },
+            {
+                name: "Belum diisi",
+                category: "lainnya",
+                version: "MLBB",
+                icon: "❓",
+                description: "Segera hadir.",
+                link: ""
+            }
+        ];
+
+        // Ambil elemen
+        const appList = document.getElementById("appList");
+        const searchInput = document.getElementById("searchInput");
+        const categoryButtons = document.querySelectorAll(".category-btn");
+        const infoCount = document.getElementById("infoCount");
+        const typedText = document.getElementById("typedText");
+        const toTop = document.getElementById("toTop");
+
+        let activeCategory = "Semua";
+
+        // =====================================
+        // 1. EFEK KETIK
+        // =====================================
+        const textToType = "Temukan script favoritmu diruhul-script,   Script sudah melalui tes uji coba! kayaknya wkwk";
+        let charIndex = 0;
+
+        function typeWriter() {
+            if (charIndex < textToType.length) {
+                typedText.textContent += textToType.charAt(charIndex);
+                charIndex++;
+                setTimeout(typeWriter, 70);
+            }
+        }
+        typeWriter();
+
+      // =====================================
+// KLIK MELedak BINTANG
+// =====================================
+document.addEventListener("click", function (e) {
+    const star = document.createElement("div");
+    star.classList.add("click-star");
+    star.textContent = "✨";
+
+    star.style.left = e.clientX + "px";
+    star.style.top = e.clientY + "px";
+
+    // arah terbang acak
+    const x = (Math.random() - 0.5) * 120;
+    const y = (Math.random() - 0.5) * 120;
+
+    star.style.setProperty("--x", x + "px");
+    star.style.setProperty("--y", y + "px");
+
+    document.body.appendChild(star);
+
+    setTimeout(() => {
+        star.remove();
+    }, 800);
+});
+
+// =====================================
+// CURSOR GLOW
+// =====================================
+const cursorGlow = document.getElementById("cursorGlow");
+
+document.addEventListener("mousemove", function (e) {
+    cursorGlow.style.left = e.clientX + "px";
+    cursorGlow.style.top = e.clientY + "px";
+});
+    
+
+        // =====================================
+        // 2. TAMPILKAN KARTU
+        // =====================================
+        function displayApps() {
+
+          
+ // =====================================
+// SEARCH FOKUS GLOW
+// =====================================
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("focus", () => {
+    searchInput.parentElement.style.transform = "scale(1.02)";
+});
+
+searchInput.addEventListener("blur", () => {
+    searchInput.parentElement.style.transform = "scale(1)";
+});
+
+// =====================================
+// KARTU MASUK SATU SATU
+// =====================================
+const cardObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+            cardObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+document.querySelectorAll(".app-card").forEach(card => {
+    card.style.opacity = "0";
+    card.style.transform = "translateY(20px)";
+    cardObserver.observe(card);
+});
+
+            const keyword = searchInput.value.toLowerCase();
+
+            const filteredApps = apps.filter(app => {
+                const matchName = app.name.toLowerCase().includes(keyword);
+                const matchCategory =
+                    activeCategory === "Semua" ||
+                    app.category === activeCategory;
+                return matchName && matchCategory;
+            });
+
+            appList.innerHTML = "";
+
+            if (filteredApps.length === 0) {
+                appList.innerHTML =
+                    '<div class="empty">script belum ada bro.</div>';
+                infoCount.textContent = "0 script ditemukan";
+                return;
+            }
+
+            infoCount.textContent =
+                filteredApps.length + " script ditemukan";
+
+            filteredApps.forEach((app, index) => {
+                const card = document.createElement("div");
+                card.className = "app-card";
+
+                // Animasi muncul bertahap
+                card.style.animationDelay = (index * 0.08) + "s";
+
+                card.innerHTML = `
+                    <div class="app-top">
+                        <div class="app-icon">${app.icon}</div>
+                        <div class="app-info">
+                            <h3>${app.name}</h3>
+                            <p>${app.category} • ${app.version}</p>
+                        </div>
+                    </div>
+                    <p class="app-description">${app.description}</p>
+                    <a href="${app.link}"
+                       class="download-btn"
+                       ${app.link ? 'target="_blank" rel="noopener noreferrer"' : ''}
+                    >
+                        Download <span class="arrow">→</span>
+
+                    </a>
+                `;
+
+                const btn = card.querySelector(".download-btn");
+
+                // Ripple efek
+                btn.addEventListener("click", function (e) {
+                    const ripple = document.createElement("span");
+                    ripple.classList.add("ripple");
+
+                    const rect = btn.getBoundingClientRect();
+                    const size = Math.max(rect.width, rect.height);
+
+                    ripple.style.width = size + "px";
+                    ripple.style.height = size + "px";
+                    ripple.style.left = (e.clientX - rect.left - size / 2) + "px";
+                    ripple.style.top = (e.clientY - rect.top - size / 2) + "px";
+
+                    btn.appendChild(ripple);
+                    setTimeout(() => ripple.remove(), 600);
+
+                    if (!app.link) {
+                        e.preventDefault();
+                        alert("Link belum ditambahkan bro!");
+                    }
+                });
+
+                // Kartu miring ikut mouse
+                card.addEventListener("mousemove", function (e) {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    const rotateX = ((y / rect.height) - 0.5) * -8;
+                    const rotateY = ((x / rect.width) - 0.5) * 8;
+
+                    card.style.transform =
+                        `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+                });
+
+                card.addEventListener("mouseleave", function () {
+                    card.style.transform = "";
+                });
+
+                appList.appendChild(card);
+            });
+        }
+            
+        // =====================================
+        // 3. SEARCH
+        // =====================================
+        searchInput.addEventListener("input", displayApps);
+         
+        // =====================================
+        // 4. FILTER KATEGORI
+        // =====================================
+        categoryButtons.forEach(button => {
+            button.addEventListener("click", function () {
+                categoryButtons.forEach(btn => btn.classList.remove("active"));
+                this.classList.add("active");
+                activeCategory = this.dataset.category;
+            
+                displayApps();
+              
+            });
+        });
+
+        // =====================================
+        // 5. SCROLL REVEAL
+        // =====================================
+        const revealElements = document.querySelectorAll(".reveal");
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // =====================================
+        // 6. BACK TO TOP
+        // =====================================
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 400) {
+                toTop.classList.add("show");
+            } else {
+                toTop.classList.remove("show");
+            }
+        });
+
+        toTop.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+
+        // =====================================
+        // 7. PARTIKEL BINTANG
+        // =====================================
+        const canvas = document.getElementById("particles");
+        const ctx = canvas.getContext("2d");
+
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        resizeCanvas();
+        window.addEventListener("resize", resizeCanvas);
+
+        function createParticles() {
+            particles = [];
+            const jumlah = Math.min(70, Math.floor(window.innerWidth / 15));
+
+            for (let i = 0; i < jumlah; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 2 + 0.5,
+                    speedX: (Math.random() - 0.5) * 0.4,
+                    speedY: (Math.random() - 0.5) * 0.4,
+                    alpha: Math.random() * 0.6 + 0.2
+                });
+            }
+        }
+// =====================================
+// EFEK KLIK RING
+// =====================================
+document.addEventListener("click", function (e) {
+    const ring = document.createElement("div");
+
+    ring.style.position = "fixed";
+    ring.style.left = e.clientX + "px";
+    ring.style.top = e.clientY + "px";
+    ring.style.width = "10px";
+    ring.style.height = "10px";
+    ring.style.border = "2px solid #b18aff";
+    ring.style.borderRadius = "50%";
+    ring.style.pointerEvents = "none";
+    ring.style.zIndex = "9999";
+    ring.style.transform = "translate(-50%, -50%)";
+    ring.style.transition = "0.6s ease-out";
+
+    document.body.appendChild(ring);
+
+    setTimeout(() => {
+        ring.style.opacity = "0";
+        ring.style.width = "60px";
+        ring.style.height = "60px";
+    }, 20);
+
+    setTimeout(() => {
+        ring.remove();
+    }, 600);
+});
+
+        createParticles();
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            particles.forEach(p => {
+                p.x += p.speedX;
+                p.y += p.speedY;
+
+                if (p.x < 0 || p.x > canvas.width) p.speedX *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(177, 138, 255, ${p.alpha})`;
+                ctx.fill();
+            });
+
+            requestAnimationFrame(animateParticles);
+        }
+
+        animateParticles();
+
+        // Jalankan
+        displayApps();
+    </script>
+
+</body>
+</html>
+
+    
